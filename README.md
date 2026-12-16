@@ -43,8 +43,4 @@ Mạng được chia thành các VLAN theo chức năng:
 
 Kiểm tra kết nối giữa các VLAN, kết nối đến máy chủ và truy cập Internet thông qua FortiGate. Đồng thời, kiểm tra khả năng giám sát thiết bị trên Zabbix và hoạt động dự phòng đường truyền trong môi trường mô phỏng.
 
-## Báo cáo
-
-Báo cáo chi tiết của dự án được đính kèm trong repository dưới dạng PDF.
-
 
