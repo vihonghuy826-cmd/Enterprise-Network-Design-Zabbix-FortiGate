@@ -1,0 +1,6 @@
+Enterprise Network Design & Performance Monitoring | PTIT
+Academic Team Project | EVE-NG, FortiGate, Zabbix
+
+• Designed and simulated a three-floor enterprise network using a Core–Distribution–Access architecture with 8 VLANs and inter-VLAN routing.
+• Integrated FortiGate for Internet connectivity, static routing, firewall policy, and NAT; implemented redundant uplinks with STP.
+• Used Zabbix with SNMP/ICMP to monitor interface traffic, bandwidth, device status, latency, and packet loss; validated VLAN connectivity, Internet access, and uplink failover in EVE-NG.
